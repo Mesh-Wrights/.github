@@ -10,7 +10,7 @@ instead of the workarounds. Everything we make is free and open source.
 
 ### MetaHuman for Blender
 
-![A MetaHuman breaking into a smile as the knobs on the face board beside her move, then easing back to neutral](https://raw.githubusercontent.com/Mesh-Wrights/MetaHumanForBlender/main/docs/images/anim/smile.gif)
+[![Your MetaHumans, alive in Blender: a MetaHuman sculpted in clay, half dressed in a pinned linen jacket, beside sliders for brows, eyes and mouth](https://mesh-wrights.github.io/MetaHumanForBlenderSite/img/social.jpg)](https://mesh-wrights.github.io/MetaHumanForBlenderSite/)
 
 Bring your MetaHumans into Blender, fully rigged and fully alive. The full face and body rigs run
 live as you animate, so what you see in Blender is exactly what you get in Unreal.
